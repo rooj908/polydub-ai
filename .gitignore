@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+uploads/*
+outputs/*
+audio/*
+models/voices/*
+!uploads/.gitkeep
+!outputs/.gitkeep
+!audio/.gitkeep
+!models/voices/.gitkeep
+!subtitles/.gitkeep

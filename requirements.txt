@@ -1,0 +1,25 @@
+# PolyDub AI — CPU-Optimized requirements.txt
+# Install: pip install -r requirements.txt
+
+# ── Core UI ───────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Speech Recognition (CPU-friendly) ─────────────────────────────────────────
+faster-whisper>=1.0.0        # 4x faster than openai-whisper on CPU
+# Uses CTranslate2 backend — no heavy torch needed for inference
+
+# ── Translation (online — no heavy model download) ────────────────────────────
+deep-translator>=1.11.4      # Google Translate — free, no API key needed
+
+# ── Text-to-Speech (lightweight) ──────────────────────────────────────────────
+gTTS>=2.5.1                  # Google TTS — fast, online, all 5 languages ✓
+pydub>=0.25.1                # Audio format conversion (mp3 → wav)
+
+# ── Audio / Video ─────────────────────────────────────────────────────────────
+moviepy>=1.0.3
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+requests>=2.31.0
